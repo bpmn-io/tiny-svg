@@ -2,8 +2,6 @@
 
 // configures browsers to run test against
 // any of [ 'ChromeHeadless', 'Chrome', 'Firefox', 'IE', 'PhantomJS' ]
-process.env.CHROME_BIN = require('puppeteer').executablePath();
-
 const browsers = (process.env.TEST_BROWSERS || 'ChromeHeadless').split(',');
 
 module.exports = function(karma) {
