@@ -255,6 +255,7 @@ describe('inner-svg', function() {
       // then
       expect(svg).to.eql(text);
     });
+
   });
 
 });
